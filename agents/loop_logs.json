@@ -1,0 +1,110 @@
+[
+  {
+    "timestamp": "2025-11-25T13:34:04",
+    "today_plan": [
+      {
+        "day": 1,
+        "topics": [
+          "DSA: Arrays"
+        ]
+      },
+      {
+        "day": 2,
+        "topics": [
+          "DSA: Linked Lists"
+        ]
+      },
+      {
+        "day": 3,
+        "topics": [
+          "DSA: Stacks"
+        ]
+      },
+      {
+        "day": 4,
+        "topics": [
+          "DSA: Queues"
+        ]
+      },
+      {
+        "day": 5,
+        "topics": [
+          "Python: Basics"
+        ]
+      },
+      {
+        "day": 6,
+        "topics": [
+          "Python: Functions"
+        ]
+      },
+      {
+        "day": 7,
+        "topics": [
+          "Python: OOP"
+        ]
+      }
+    ],
+    "completed_topics": [
+      "Arrays"
+    ],
+    "weak_topics": [],
+    "recommended_next_focus": [
+      "Revise: Arrays"
+    ]
+  },
+  {
+    "timestamp": "2025-11-25T13:34:35",
+    "today_plan": [
+      {
+        "day": 1,
+        "topics": [
+          "DSA: Arrays"
+        ]
+      },
+      {
+        "day": 2,
+        "topics": [
+          "DSA: Linked Lists"
+        ]
+      },
+      {
+        "day": 3,
+        "topics": [
+          "DSA: Stacks"
+        ]
+      },
+      {
+        "day": 4,
+        "topics": [
+          "DSA: Queues"
+        ]
+      },
+      {
+        "day": 5,
+        "topics": [
+          "Python: Basics"
+        ]
+      },
+      {
+        "day": 6,
+        "topics": [
+          "Python: Functions"
+        ]
+      },
+      {
+        "day": 7,
+        "topics": [
+          "Python: OOP"
+        ]
+      }
+    ],
+    "completed_topics": [
+      "Arrays"
+    ],
+    "weak_topics": [],
+    "recommended_next_focus": [
+      "Revise: Arrays"
+    ]
+  }
+]
